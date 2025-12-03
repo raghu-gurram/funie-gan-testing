@@ -11,3 +11,9 @@ pretrained/FUnIE_GAN/
 psnr_ssim_summary/
 *.ipynb
 paper_figures/*.eps
+metrics/
+results_funiegan_uieb100/
+results_raunet_uieb100/
+results_ugan_uieb100/
+results_waternet_uieb100/
+comparison_metrics.csv

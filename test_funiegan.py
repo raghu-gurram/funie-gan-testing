@@ -71,7 +71,8 @@ test_files.sort()
 
 # Initialize generator of FUnIE_GAN
 model = GeneratorFunieGAN().to(DEVICE)
-model.load_state_dict(torch.load(model_path))
+# model.load_state_dict(torch.load(model_path))
+model.load_state_dict(torch.load(model_path, map_location=torch.device('cpu'))) 
 model.eval()
 logger.info(f"Loaded model from {model_path}")
 

@@ -64,7 +64,8 @@ test_dl = DataLoader(test_ds, batch_size=1)
 
 # Initialize model
 model = WaterNet().to(DEVICE)
-model.load_state_dict(torch.load(model_path))
+# model.load_state_dict(torch.load(model_path))
+model.load_state_dict(torch.load(model_path, map_location=torch.device('cpu')))
 model.eval()
 logger.info(f"Loaded model from {model_path}")
 
